@@ -308,8 +308,8 @@ __metadata:
   linkType: hard
 
 "@napi-rs/cli@npm:^3.10.5":
-  version: 3.10.12
-  resolution: "@napi-rs/cli@npm:3.10.12"
+  version: 3.12.0
+  resolution: "@napi-rs/cli@npm:3.12.0"
   dependencies:
     "@inquirer/prompts": "npm:^8.7.5"
     "@napi-rs/cross-toolchain": "npm:^1.0.5"
@@ -337,7 +337,7 @@ __metadata:
   bin:
     napi: dist/cli.js
     napi-raw: cli.mjs
-  checksum: 10c0/e5d6f5ee0d04fb910ea4fb52b1faeac329f34df3c05252b3b4abb2a6f290ed774e09bbbe0ac7c01e71076ed6bc24969a76782594604a71eba4f0ba66aedf21fe
+  checksum: 10c0/182940d9e5590a3dcf4db9539c78c4824162aa6dff9a76446b093eb25c04e219a9641f91c1be31ece015cf4bbf3338a736f94bbe8ab1e3b9b6c9cb19ed5da8ac
   languageName: node
   linkType: hard
 
